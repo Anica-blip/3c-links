@@ -1,68 +1,125 @@
-# 3C Clubhouse Links
+# 🎠 3C Clock Carousel
 
 > ⚖️ This repository is protected under a binding [Legal Disclaimer](./LEGAL_DISCLAIMER.md) that governs all use, cloning, and forking from the date of inception. Please read before use.
 
-This project is part of the 3C Thread To Success™ ecosystem — a growing digital platform that combines creativity, structure, and real-world application.
+> A 3C Thread To Success™ Cooking Lab open-source tool. Animate uploaded card images in a vertical clock-rotation carousel sequence and export the result as a WebM video — ready for conversion to MP4 for social media and content production.
+> Live at [anica-blip.github.io/3c-clock-carousel](https://anica-blip.github.io/3c-clock-carousel/).
 
-The 3C Thread To Success™ brand, including its name, structure, characters (Aurion 3C Mascot), and overall system design, remains the intellectual property of the creator and is not included in this license.
+---
 
+**⚠️ Intellectual Property Notice**
+This repository is open source under the MIT License — the code skeleton is free to clone and adapt.
+The 3C Thread To Success™ brand, including its name, structure, characters (Caelum, Aurion, Jan, Casey, Anica), persona system (Falcon, Panther, Wolf, Lion), philosophy, and overall ecosystem identity remains the intellectual property of the creator and is **not** included in this license.
 Commercial use of the brand or replication of the ecosystem identity is not permitted without permission.
 
 ---
 
-A customizable, brandable “Linktree-style” landing page for 3C Clubhouse — share all your important links, announcements, videos, and more, with analytics, dark mode, and full control.
+## 🎭 The 3C Ecosystem
 
-## Features
+This project is part of a larger system built around five core identities:
 
-- Social media icons
-- Short bio/about section
-- Announcement banner
-- Video or GIF embed
-- Link groups (categories)
-- Newsletter subscribe form
-- Contact button
-- QR code for easy sharing
-- Custom favicon/logo
-- Light/dark mode toggle
-- Basic analytics (per-link click count, per browser)
-- Easy to embed in Notion, Telegram, etc.
+**Aurion** → Engagement & Experience — 3C Mascot, community voice, diamond-energy guide
+**Caelum** → Structure & Direction — Chief Advisor, PR Manager, Brand Integrity Officer
+**Jan** → Clarity & Support — Writing Director, Lifeline Mentor & Anchor
+**Casey** → Story & Play — Creative Director, Lifeline Playmaker & Ace Maven
+**Anica (Founder)** → Authority & Vision — Systems Strategist, Project Architect, the Chef
 
-## How to Use
+Together, they create a balanced environment for growth, learning, and progression.
 
-1. **Clone or download this repository.**
-2. **Replace images** (`logo.png`, `banner.png`, `favicon.png`, social icons) with your own.
-3. **Edit `index.html`** to update links, groups, video, and text.
-4. **Deploy:**  
-   - On GitHub, go to Settings > Pages > Source: select `main` branch, `/root` folder.
-   - Your live page will be at `https://yourusername.github.io/3c-links/`
-5. **Share or embed** the link as needed!
+---
+
+## ✨ Features
+
+- **Drag & Drop Upload** — upload multiple card images at once
+- **Drag-to-Reorder** — rearrange card sequence directly in the upload panel
+- **Clock Carousel Animation** — 2 cards visible at a time; front card pops up on entry, shifts back as the next card rises
+- **Timing Controls** — adjust card display duration, transition speed, and export loop count
+- **Background Controls** — set custom background colour or enable transparent background for compositing
+- **WebM Export** — records the animation via the browser's native `MediaRecorder` API and auto-downloads the file
+- **Watermarked** — 3C branding embedded in every export
+- **No Dependencies** — pure vanilla HTML, CSS, and JavaScript
+
+---
+
+## 🖥️ Usage
+
+1. Open `index.html` in a supported browser (Chrome, Edge, or Firefox)
+2. Upload 2 or more portrait card images using the upload panel
+3. Drag thumbnails to reorder the card sequence
+4. Adjust timing and background settings
+5. Click **▶ Play** to preview the animation
+6. Click **⬇ Export WebM** to record and download the video
+
+### Converting WebM → MP4
+
+The exported file is a `.webm` video. To convert:
+
+- **[HandBrake](https://handbrake.fr/)** (free, GUI) — recommended for quick conversions
+- **FFmpeg** (CLI): `ffmpeg -i 3c-clock-carousel.webm -c:v libx264 output.mp4`
+- **[CloudConvert](https://cloudconvert.com/)** — browser-based, no install
+
+---
+
+## 🌐 Browser Compatibility
+
+| Browser | Preview | Export (WebM) |
+|---------|---------|---------------|
+| Chrome  | ✅      | ✅            |
+| Edge    | ✅      | ✅            |
+| Firefox | ✅      | ✅            |
+| Safari  | ✅      | ❌ Not supported |
+
+> Safari does not support `canvas.captureStream()`. Export will show an error on Safari. Use Chrome or Edge for the full workflow.
+
+---
+
+## 🛠️ Tech Stack
+
+- **Vanilla HTML5 / CSS3 / JavaScript** — no frameworks, no build tools
+- **Canvas API** — frame-by-frame animation rendering
+- **MediaRecorder API** — browser-native video recording
+- **File API** — local image loading without a server
+
+---
+
+## 📁 File Structure
+
+```
+3c-clock-carousel/
+├── index.html     Main application
+├── style.css      Styles and layout
+├── app.js         Animation, upload, and export logic
+├── README.md
+├── SETUP.md
+└── LICENSE
+```
+
+---
+
+## 📜 License
+
+MIT License — see [LICENSE](./LICENSE)
 
 ---
 
 ## 🎨 Credits
 
-*Originally designed & built by GitHub Copilot × Chef Anica · 3C Thread To Success™ Cooking Lab*
+*Designed and Built with ❤️ by Claude (Anthropic) × Chef Anica · 3C Thread To Success™ Cooking Lab* 🧪👨‍🍳
 
-*Styled & enhanced with ❤️ by Claude Sonnet 4.6 (Anthropic) × Chef Anica · 3C Thread To Success™ Cooking Lab 🧪👨‍🍳*
+*"Think Smarter, Not Harder — Zero Shortcuts"*
 
 ---
 
 ## 👤 Creator
 
-Anica-blip (“Chef”)
+**Anica-blip ("Chef")**
 Founder of 3C Thread To Success™ ("Cooking Lab")
 Independent Creator | Community Builder
 
 ---
 
-🧠 Philosophy
+## 🧠 Philosophy
 
-“Think it. Do it. Own it.”
+*"Think it. Do it. Own it."*
 
-This project was built from vision, persistence, and a commitment to creating meaningful and structured experiences — even with minimal resources.
-
-## License
-
-MIT License — see [LICENSE](LICENSE) for details.
-
----
+This project was built from vision, persistence, and a commitment to creating meaningful and structured experiences — even with minimal resources. The Clock Carousel exists so that a set of cards can become a moving piece of content in minutes.
