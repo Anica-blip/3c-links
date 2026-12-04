@@ -1,9 +1,9 @@
-# 🎠 3C Clock Carousel
+# 🔗 3C Clubhouse Links
 
 > ⚖️ This repository is protected under a binding [Legal Disclaimer](./LEGAL_DISCLAIMER.md) that governs all use, cloning, and forking from the date of inception. Please read before use.
 
-> A 3C Thread To Success™ Cooking Lab open-source tool. Animate uploaded card images in a vertical clock-rotation carousel sequence and export the result as a WebM video — ready for conversion to MP4 for social media and content production.
-> Live at [anica-blip.github.io/3c-clock-carousel](https://anica-blip.github.io/3c-clock-carousel/).
+> A customizable, brandable “Linktree-style” landing page for 3C Clubhouse — share all your important links, announcements, videos, and more, with analytics, dark mode, and full control.
+> Live at [anica-blip.github.io/3c-links](https://anica-blip.github.io/3c-links/).
 
 ---
 
@@ -28,77 +28,34 @@ Together, they create a balanced environment for growth, learning, and progressi
 
 ---
 
-## ✨ Features
+## Features
 
-- **Drag & Drop Upload** — upload multiple card images at once
-- **Drag-to-Reorder** — rearrange card sequence directly in the upload panel
-- **Clock Carousel Animation** — 2 cards visible at a time; front card pops up on entry, shifts back as the next card rises
-- **Timing Controls** — adjust card display duration, transition speed, and export loop count
-- **Background Controls** — set custom background colour or enable transparent background for compositing
-- **WebM Export** — records the animation via the browser's native `MediaRecorder` API and auto-downloads the file
-- **Watermarked** — 3C branding embedded in every export
-- **No Dependencies** — pure vanilla HTML, CSS, and JavaScript
+- Social media icons
+- Short bio/about section
+- Announcement banner
+- Video or GIF embed
+- Link groups (categories)
+- Newsletter subscribe form
+- Contact button
+- QR code for easy sharing
+- Custom favicon/logo
+- Light/dark mode toggle
+- Basic analytics (per-link click count, per browser)
+- Easy to embed in Notion, Telegram, etc.
 
----
+## How to Use
 
-## 🖥️ Usage
+1. **Clone or download this repository.**
+2. **Replace images** (`logo.png`, `banner.png`, `favicon.png`, social icons) with your own.
+3. **Edit `index.html`** to update links, groups, video, and text.
+4. **Deploy:**  
+   - On GitHub, go to Settings > Pages > Source: select `main` branch, `/root` folder.
+   - Your live page will be at `https://yourusername.github.io/3c-links/`
+5. **Share or embed** the link as needed!
 
-1. Open `index.html` in a supported browser (Chrome, Edge, or Firefox)
-2. Upload 2 or more portrait card images using the upload panel
-3. Drag thumbnails to reorder the card sequence
-4. Adjust timing and background settings
-5. Click **▶ Play** to preview the animation
-6. Click **⬇ Export WebM** to record and download the video
+## License
 
-### Converting WebM → MP4
-
-The exported file is a `.webm` video. To convert:
-
-- **[HandBrake](https://handbrake.fr/)** (free, GUI) — recommended for quick conversions
-- **FFmpeg** (CLI): `ffmpeg -i 3c-clock-carousel.webm -c:v libx264 output.mp4`
-- **[CloudConvert](https://cloudconvert.com/)** — browser-based, no install
-
----
-
-## 🌐 Browser Compatibility
-
-| Browser | Preview | Export (WebM) |
-|---------|---------|---------------|
-| Chrome  | ✅      | ✅            |
-| Edge    | ✅      | ✅            |
-| Firefox | ✅      | ✅            |
-| Safari  | ✅      | ❌ Not supported |
-
-> Safari does not support `canvas.captureStream()`. Export will show an error on Safari. Use Chrome or Edge for the full workflow.
-
----
-
-## 🛠️ Tech Stack
-
-- **Vanilla HTML5 / CSS3 / JavaScript** — no frameworks, no build tools
-- **Canvas API** — frame-by-frame animation rendering
-- **MediaRecorder API** — browser-native video recording
-- **File API** — local image loading without a server
-
----
-
-## 📁 File Structure
-
-```
-3c-clock-carousel/
-├── index.html     Main application
-├── style.css      Styles and layout
-├── app.js         Animation, upload, and export logic
-├── README.md
-├── SETUP.md
-└── LICENSE
-```
-
----
-
-## 📜 License
-
-MIT License — see [LICENSE](./LICENSE)
+MIT License — see [LICENSE](LICENSE) for details.
 
 ---
 
@@ -122,4 +79,4 @@ Independent Creator | Community Builder
 
 *"Think it. Do it. Own it."*
 
-This project was built from vision, persistence, and a commitment to creating meaningful and structured experiences — even with minimal resources. The Clock Carousel exists so that a set of cards can become a moving piece of content in minutes.
+This project was built from vision, persistence, and a commitment to creating meaningful and structured experiences — even with minimal resources. The Links page exists so that everything the Clubhouse shares can be found in one place.
