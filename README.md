@@ -28,34 +28,55 @@ Together, they create a balanced environment for growth, learning, and progressi
 
 ---
 
-## Features
+## 🔗 What Is 3C Clubhouse Links?
 
-- Social media icons
-- Short bio/about section
-- Announcement banner
-- Video or GIF embed
-- Link groups (categories)
-- Newsletter subscribe form
+The "link in bio" page of the 3C community: one mobile-friendly page that gathers the welcome video, the guidebook, the community hubs, the social channels, a newsletter box, a contact button and a QR code for sharing. Visitors do not sign in. Live at https://anica-blip.github.io/3c-links/
+
+What is on the page:
+
+- Logo, title, tagline and subtitles
+- Welcome video with its own small player (play, stop, seek, mute)
+- Welcome Guide Book link
+- Link groups: 3C Community Hubs and Social Media
+- Brand banner (animated GIF)
+- Newsletter box (opens the visitor's own mail app; see SETUP.md)
 - Contact button
-- QR code for easy sharing
-- Custom favicon/logo
-- Light/dark mode toggle
-- Basic analytics (per-link click count, per browser)
-- Easy to embed in Notion, Telegram, etc.
+- QR code of the page address
+- Link click counter, kept in the visitor's own browser only, with a "View Stats" window
 
-## How to Use
+## 🗂️ File Structure
 
-1. **Clone or download this repository.**
-2. **Replace images** (`logo.png`, `banner.png`, `favicon.png`, social icons) with your own.
-3. **Edit `index.html`** to update links, groups, video, and text.
-4. **Deploy:**  
-   - On GitHub, go to Settings > Pages > Source: select `main` branch, `/root` folder.
-   - Your live page will be at `https://yourusername.github.io/3c-links/`
-5. **Share or embed** the link as needed!
+- `index.html` – The whole page, with the video player script inside it.
+- `script.js` – QR code, link click counter, stats window, newsletter message.
+- `style.css` – All styles.
+- `fonts.css` and `fonts/` – Self-hosted fonts (Inter, Arimo, Caveat).
+- `qrcode.min.js` – Self-hosted copy of the open-source `qrcode` library.
+- Images: `Aurion_sm.png` (share picture), `Backgroud - GitHub Links.png` (page background), `Brand promo - GitHub Links.gif` (banner), `Favicon image - GitHub Links.png` (tab icon), `logo 80 x 120px - GitHub Links.png` (logo).
+- `LICENSE`, `LEGAL_DISCLAIMER.md` – Licence and legal terms.
 
-## License
+## ⚙️ How It Is Built
 
-MIT License — see [LICENSE](LICENSE) for details.
+| Part | What |
+|---|---|
+| Front end | Plain HTML, CSS and JavaScript, no build step. Fonts and the QR library are self-hosted |
+| Database | None |
+| Files | Images in this repo; the welcome video is loaded from the 3C public library files address |
+| Worker | None |
+| Hosting | GitHub Pages |
+| Sign-in | None |
+
+Names only here. Every address and step is in [SETUP.md](SETUP.md).
+
+## 🔐 Security and Privacy
+
+- **No accounts, no database, no secrets.** The page's own code collects and stores nothing about visitors.
+- **Click counter:** counts are kept in the visitor's own browser only and never leave it.
+- **No outside font or script service** is loaded. The video, the guidebook and the social links are opened from their own sites.
+
+## 📖 Documentation
+
+- [SETUP.md](SETUP.md) — every connection and step to run, change or move this page
+- [LEGAL_DISCLAIMER.md](LEGAL_DISCLAIMER.md)
 
 ---
 

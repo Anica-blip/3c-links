@@ -1,5 +1,6 @@
 // script.js - Updated
 
+window.onload = function () {
   // QR code
   let url = window.location.href;
   QRCode.toCanvas(document.getElementById('qrCode'), url, {width:150}, function (error) {
