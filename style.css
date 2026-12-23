@@ -220,7 +220,6 @@ body {
 
 /* Glass container housing the video */
 .video-glass-container {
-  box-sizing: border-box;
   width: 100%;
   max-width: 380px;
   background: rgba(255, 255, 255, 0.06);
