@@ -3,7 +3,7 @@
 window.onload = function () {
   // QR code
   let url = window.location.href;
-  QRCode.toCanvas(document.getElementById('qrCode'), url, {width:150, color:{dark:'#000000', light:'#cfcfd6'}}, function (error) {
+  QRCode.toCanvas(document.getElementById('qrCode'), url, {width:150, color:{dark:'#000000', light:'#a6a6a6'}}, function (error) {
     if (error) console.error(error);
   });
   // Show stats modal if needed

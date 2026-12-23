@@ -51,7 +51,7 @@ What is on the page:
 - `style.css` – All styles.
 - `fonts.css` and `fonts/` – Self-hosted fonts (Inter, Arimo, Caveat).
 - `qrcode.min.js` – Self-hosted copy of the open-source `qrcode` library.
-- Images: `Aurion_sm.png` (share picture), `Backgroud - GitHub Links.png` (page background), `Brand promo - GitHub Links.gif` (banner), `Favicon image - GitHub Links.png` (tab icon), `logo 80 x 120px - GitHub Links.png` (logo).
+- Images: `Aurion_sm.png` (share picture), `Backgroud - GitHub Links.png` (page background), `Brand promo - GitHub Links.gif` (banner), `favicon.png` (tab icon), `logo 80 x 120px - GitHub Links.png` (logo).
 - `LICENSE`, `LEGAL_DISCLAIMER.md` – Licence and legal terms.
 
 ## ⚙️ How It Is Built
