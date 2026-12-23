@@ -455,7 +455,7 @@ body {
 #qrCode {
   margin: 0 auto;
   display: block;
-  background: #fff;
+  background: #cfcfd6;
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(146,168,209,0.10);
 }
@@ -470,6 +470,10 @@ footer {
 footer a {
   color: var(--blue-accent);
   text-decoration: underline;
+}
+
+.watermark .heart {
+  color: #e0245e;
 }
 
 /* ── Stats modal – glass ── */
