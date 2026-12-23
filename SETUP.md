@@ -7,7 +7,7 @@ Names only. No secret values are written in this file. Written to the Cooking La
 
 ## 1. What it is
 
-Repo: `Anica-blip/3c-links`. The "link in bio" page of the 3C community: one static page with the welcome video, the Welcome Guide Book link, two link groups (3C Community Hubs, Social Media), a brand banner, a newsletter box, a contact button and a QR code of the page address. It has no sign-in, no database and no Worker. A small link click counter keeps its numbers in the visitor's own browser (`localStorage`, keys starting `linkstat_`) and shows them in a "View Stats" window; the numbers never leave that browser.
+Repo: `Anica-blip/3c-links`. The "link in bio" page of the 3C community: one static page with the welcome video, the Welcome Guide Book link, two link groups (3C Community Hubs, Social Media), a brand banner, a contact button, a QR code of the page address and a footer with the Privacy Policy link and the 3C watermark. It has no sign-in, no database and no Worker. A small link click counter keeps its numbers in the visitor's own browser (`localStorage`, keys starting `linkstat_`) and shows them in a "View Stats" window; the numbers never leave that browser.
 
 ## 2. Addresses
 
@@ -25,7 +25,8 @@ Repo: `Anica-blip/3c-links`. The "link in bio" page of the 3C community: one sta
 | 3C public library files address (`files.3c-public-library.org`) | Serves the welcome video `Aurion 3C Mascot Intro.mp4` |
 | Heyzine | The Welcome Guide Book flip-book (a link only) |
 | Outbound links | 3C websites, Dash Notes (`3C-Goal-Tracker` on GitHub Pages), Telegram, YouTube, TikTok, Pinterest: plain links the visitor clicks |
-| Visitor's own mail app | The Subscribe form and the Contact button are `mailto:` links to the 3C contact mailbox; nothing is sent by the page itself |
+| Visitor's own mail app | The Contact Us button is a `mailto:` link to the 3C helpline mailbox; nothing is sent by the page itself |
+| Privacy Policy | A link in the footer to `https://3c-innergrowth.com/privacy.html` (the main website's policy, kept in the `3c-innergrowth-com` repo) |
 | Fonts | Self-hosted in `fonts/` (Inter 400/600/700, Arimo 700, Caveat 400; SIL Open Font License 1.1). Nothing is loaded from Google |
 | QR library | Self-hosted copy `qrcode.min.js` (`qrcode` 1.5.3, MIT licence), exposes `window.QRCode` |
 
@@ -69,8 +70,9 @@ Run on 23.12.2026 in headless Chrome against a local copy of the repo, with the 
 
 ## 9. Open points
 
-- **Newsletter box and footer: on hold, Chef's word 23.12.2026.** Chef says the newsletter now lives in the `3c-content-library` repo, and asked to discuss before anything is changed here. Today the Subscribe form is a `mailto:` form that only opens the visitor's mail app and stores nothing, and the footer reads "© 2025 3C Clubhouse". Both are left exactly as they were.
-- The 3C contact mailbox address is written in `index.html` (the form and the Contact button) because it is shown to the public by design. It is not written in this file.
+- **The Privacy Policy does not name this page.** The policy on 3c-innergrowth.com says it applies to `3c-innergrowth.com`, `3c-public-library.org` and `3c-innergrowth.club`. This page lives on `anica-blip.github.io`, and the policy does not mention it or its click counter (stored only in the visitor's own browser). Whether the policy needs a sentence for it is Chef's decision; the policy repo is private and was not changed.
+- The QR code is drawn when the whole page has finished loading (`window.onload`), so on a slow connection it appears a few seconds after the rest of the page. Left as it was written.
+- `style.css` still holds the old styles for the removed newsletter box. They do nothing and were left alone.
 - The welcome video address and the Heyzine link were not opened in this session.
 - The Pages source setting was not checked.
 
@@ -80,3 +82,5 @@ Run on 23.12.2026 in headless Chrome against a local copy of the repo, with the 
 |---|---|---|
 | 23.12.2026 | SETUP.md added (section G). README brought to the full template, with its wrong file names and "how to use" steps replaced | Champ, on Chef's word (Chief's report 23.12) |
 | 23.12.2026 | `script.js`: restored the missing line `window.onload = function () {` (the file had a syntax error, so none of it ran). `index.html`: favicon link now points to the real file; Google Fonts link removed and `fonts.css` added; QR library link (dead at unpkg) replaced by the self-hosted `qrcode.min.js` | Champ, on Chef's word |
+| 23.12.2026 | Chef's label changes: "3C Active Thinking Hub" button renamed "3C Public Library"; Subscribe for Updates box removed (with its handler in `script.js`); Contact Us now opens a mail to the 3C helpline mailbox; footer year "2025–2026", Privacy Policy link and the 3C watermark added | Champ, on Chef's word |
+| 23.12.2026 | "Scan to open this page:" line (above the QR code) set to light grey italic, on Chef's word (it was default black and read like page content) | Champ, on Chef's word |

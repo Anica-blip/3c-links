@@ -447,6 +447,11 @@ body {
 .qr-section {
   margin: 18px 0 6px 0;
 }
+.qr-section h4 {
+  color: #cfcfd6;
+  font-style: italic;
+  font-weight: 400;
+}
 #qrCode {
   margin: 0 auto;
   display: block;

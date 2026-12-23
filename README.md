@@ -30,7 +30,7 @@ Together, they create a balanced environment for growth, learning, and progressi
 
 ## 🔗 What Is 3C Clubhouse Links?
 
-The "link in bio" page of the 3C community: one mobile-friendly page that gathers the welcome video, the guidebook, the community hubs, the social channels, a newsletter box, a contact button and a QR code for sharing. Visitors do not sign in. Live at https://anica-blip.github.io/3c-links/
+The "link in bio" page of the 3C community: one mobile-friendly page that gathers the welcome video, the guidebook, the community hubs, the social channels, a contact button and a QR code for sharing. Visitors do not sign in. Live at https://anica-blip.github.io/3c-links/
 
 What is on the page:
 
@@ -39,15 +39,15 @@ What is on the page:
 - Welcome Guide Book link
 - Link groups: 3C Community Hubs and Social Media
 - Brand banner (animated GIF)
-- Newsletter box (opens the visitor's own mail app; see SETUP.md)
-- Contact button
+- Contact button (opens the visitor's own mail app)
 - QR code of the page address
 - Link click counter, kept in the visitor's own browser only, with a "View Stats" window
+- Footer with the Privacy Policy link and the 3C watermark
 
 ## 🗂️ File Structure
 
 - `index.html` – The whole page, with the video player script inside it.
-- `script.js` – QR code, link click counter, stats window, newsletter message.
+- `script.js` – QR code, link click counter and stats window.
 - `style.css` – All styles.
 - `fonts.css` and `fonts/` – Self-hosted fonts (Inter, Arimo, Caveat).
 - `qrcode.min.js` – Self-hosted copy of the open-source `qrcode` library.
@@ -72,6 +72,7 @@ Names only here. Every address and step is in [SETUP.md](SETUP.md).
 - **No accounts, no database, no secrets.** The page's own code collects and stores nothing about visitors.
 - **Click counter:** counts are kept in the visitor's own browser only and never leave it.
 - **No outside font or script service** is loaded. The video, the guidebook and the social links are opened from their own sites.
+- **Privacy Policy:** the footer links to the policy of the main website, https://3c-innergrowth.com/privacy.html
 
 ## 📖 Documentation
 

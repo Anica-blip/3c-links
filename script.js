@@ -42,11 +42,6 @@ window.onclick = function(event) {
   if (event.target == modal) modal.style.display = "none";
 };
 
-// --- NEWSLETTER: Just a subscribe confirmation for now ---
-document.getElementById('newsletterForm').onsubmit = function(e) {
-  alert('Thank you for subscribing! You will be contacted soon.');
-};
-
 // --- FOCUS: Accessibility for modal close ---
 document.getElementById('closeModal').tabIndex = 0;
 document.getElementById('closeModal').onkeydown = function(e) {
